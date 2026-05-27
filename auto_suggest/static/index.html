@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenSearch KYC Autocomplete</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>OpenSearch KYC Real-Time Auto Search</h1>
+      <p>Type in a field and get live suggestions for municipality, ward, tole, address, and person names.</p>
+    </header>
+
+    <div class="search-grid">
+      <section class="card">
+        <h2>Tole Search</h2>
+        <input id="toleInput" placeholder="Type tole name, e.g. 'tole wam'" autocomplete="off" />
+        <ul id="toleSuggestions" class="suggestions"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Municipality Search</h2>
+        <input id="municipalityInput" placeholder="Type municipality name" autocomplete="off" />
+        <ul id="municipalitySuggestions" class="suggestions"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Ward Search</h2>
+        <input id="wardInput" placeholder="Type ward number or name" autocomplete="off" />
+        <ul id="wardSuggestions" class="suggestions"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Address Search</h2>
+        <input id="addressInput" placeholder="Type an address or tole" autocomplete="off" />
+        <ul id="addressSuggestions" class="suggestions"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Person Search</h2>
+        <input id="personInput" placeholder="Type a person name" autocomplete="off" />
+        <ul id="personSuggestions" class="suggestions"></ul>
+      </section>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
